@@ -1,17 +1,26 @@
 body {
     text-align: center;
     font-family: Arial;
-    background-color: lightblue;
+    background-color: lightyellow;
 }
 
 h1 {
-    color: darkblue;
+    color: darkgreen;
+}
+
+input {
+    padding: 8px;
+    margin: 10px;
 }
 
 button {
     padding: 10px;
-    background-color: green;
+    background-color: blue;
     color: white;
     border: none;
-    cursor: pointer;
+}
+
+li {
+    list-style: none;
+    padding: 5px;
 }

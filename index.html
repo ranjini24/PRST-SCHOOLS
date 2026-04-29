@@ -1,16 +1,21 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple W3Schools Example</title>
-    <link rel="stylesheet" href="prst.css">
+    <title>Courses Page</title>
+    <link rel="stylesheet" href="courses.css">
 </head>
 <body>
 
-    <h1>Welcome</h1>
-    <p id="text">Click the button to change this text</p>
+    <h1>My Courses</h1>
 
-    <button onclick="changeText()"> click here!!</button>
+    <ul id="courseList">
+        <li>HTML Basics</li>
+        <li>CSS Fundamentals</li>
+    </ul>
 
-    <script src="prst.js"></script>
+    <input type="text" id="courseInput" placeholder="Add new course">
+    <button onclick="addCourse()">Add Course</button>
+
+    <script src="courses.js"></script>
 </body>
 </html>
